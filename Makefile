@@ -9,6 +9,7 @@ xlsx:
 	python3 main.py
 
 docx:
+	cd scripts && npm install --silent
 	node scripts/md_to_docx.js docs/01_Underwriting_Guidelines.md $(OUT)/02_Filing_Draft/Underwriting_Guidelines_v1.docx
 	node scripts/md_to_docx.js docs/03_Policy_Forms_and_Endorsements.md $(OUT)/02_Filing_Draft/Policy_Forms_v1.docx
 	node scripts/build_cover_note_docx.js

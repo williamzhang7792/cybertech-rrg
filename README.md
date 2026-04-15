@@ -1,6 +1,6 @@
-# CyberTech RRG — Rate Engine and Financial Model
+# CyberTech RRG
 
-I built a regulatory filing package and go-to-market strategy for a Cyber Liability Risk Retention Group targeting US tech companies. The entire model is config-driven — every assumption lives in [`config.py`](config.py) with source citations. Change one number, re-run, all workbooks update.
+I built a regulatory filing package and go-to-market strategy for a Cyber Liability Risk Retention Group targeting US tech companies. The entire model is config-driven. Every assumption lives in [`config.py`](config.py) with source citations. Change one number, re-run, all workbooks update.
 
 The submission package (docx, xlsx, PDFs, precedent filings, GTM presentation) is on [Google Drive](https://drive.google.com/drive/folders/1LBnKUIlYI4yzs9H2_WyaHMFEobimgcH6?usp=drive_link). This repo is the source code that generated it.
 
@@ -12,7 +12,7 @@ The submission package (docx, xlsx, PDFs, precedent filings, GTM presentation) i
 - Rate tables with ILFs, size factors, and schedule rating across 3 risk tiers
 - 5-year feasibility pro forma with 5 stress scenarios
 - Corgi P&L projections, unit economics, and GTM financial model
-- Underwriting guidelines, policy forms, and reasoning narrative — all in markdown, converted to docx/pdf
+- Underwriting guidelines, policy forms, and reasoning narrative. All in markdown, converted to docx/pdf
 
 ---
 

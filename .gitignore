@@ -208,6 +208,8 @@ __marimo__/
 
 # Node
 node_modules/
+scripts/node_modules/
+scripts/package-lock.json
 
 # OS
 .DS_Store
