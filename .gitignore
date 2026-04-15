@@ -205,3 +205,16 @@ cython_debug/
 marimo/_static/
 marimo/_lsp/
 __marimo__/
+
+# Node
+node_modules/
+
+# OS
+.DS_Store
+
+# Word temp files
+~$*
+
+# Submission folder (deliverables live on Drive, not in git)
+Cyber_RRG_Filing_WilliamZhang/*
+!Cyber_RRG_Filing_WilliamZhang/README.md
